@@ -4,4 +4,3 @@ Write a program that plays tic-tac-toe. The tic-tac-toe game is played on a 3x3 
 Your program should look like this:
 https://www.youtube.com/watch?v=wdre-M8Lbq8&feature=youtu.be 
 
-
